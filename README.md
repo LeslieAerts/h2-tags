@@ -4,6 +4,7 @@ A collection of my own created Halo 2 tags.
 
 If you like my work, please consider donating at https://ko-fi.com/lalsy
  
+## Usage
  
 To use these tags, simply drop `lalsy-tag-releases` into your H2EK/tags folder. 
 Every tag should just work out of the box and has been compressed into their own folder.
@@ -96,8 +97,3 @@ Please follow the tutorial on C20 here: https://c20.reclaimers.net/h2/guides/enc
 ![](img/odst_1.png) 
 
 ---
- 
-## Usage
- 
-1. Download the tags you want.
-2. Copy them into your Halo 2 tags folder.
