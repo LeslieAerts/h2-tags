@@ -1,11 +1,18 @@
 # Halo 2 Tags
  
-A collection of the Halo 2 tags that I have created that are free to use.
+A collection of my own created Halo 2 tags.
 
-If you like my work though, please consider a coffee at https://ko-fi.com/lalsy !
+If you like my work, consider donating at https://ko-fi.com/lalsy
  
 ---
-  
+ 
+## Characters
+ 
+No Characters yet 
+![Characters preview](images/characters.png)
+ 
+---
+ 
 ## Vehicles
  
 ### Phantom Advanced (Under development)
@@ -20,6 +27,8 @@ In my vision, the Phantom was supposed to be what it was in Halo 2 E3, Halo 2 an
 * Manned turrets that open via sides
 * Landing gear
 * TODO: Full open-able hatches on the side, like Halo 3.
+
+![Phantom Advanced preview](images/phantom-advanced.png)
  
 ### Halo 2 Cut Vehicle: Covenant Lightbridge Ship (Under development)
  
@@ -29,7 +38,7 @@ The covenant lightbridge ship that enables traversal across large chasms due to 
 TODO: HSC here
 ```
  
-![Covenant Lightbridge Ship preview](img/lightbridge-ship.png)
+![Covenant Lightbridge Ship preview](images/lightbridge-ship.png)
  
 ### Halo 2 Cut Vehicle: Command Shuttle (Under development)
   ![](/img/command_shuttle.png)
@@ -43,44 +52,44 @@ TODO: HSC here
 ![Command Shuttle preview](images/command-shuttle.png)
  
 ### Gameplay Enabled HEV ODST Pod
-
-![](img/odst_0.png) 
-![](img/odst_1.png) 
  
 The ODST drop pod (HEV), now fully set up for use in gameplay. Below an example script on how to have it be placed.
 
-Please follow the tutorial on C20.
+Please follow the tutorial on C20 here: https://c20.reclaimers.net/h2/guides/encounters/insertion_pod/
 
 ```
-(script dormant script_pod1
-	(object_create pod1)
+(global effect pod_effect "scenarios\custom_levels\solo_headlong\effects\insertion_pod_impact")
 
-	(device_set_position pod1 1.0)
-	(sleep (random_range 25 30))
+(script static void script_pod1
+    (object_create hev_inserter)
 
-	(ai_place drop_pods/1)
+    (device_set_position hev_inserter 1.0)
+    (sleep (random_range 25 30))
 
-	(objects_attach pod1 "pod_attach" (ai_vehicle_get drop_pods/1) "pod_attach")
-	(effect_new_on_object_marker effects\cinematics\05\hev_retro_rocket_short (ai_vehicle_get drop_pods/1) "retro_rocket")
+    (ai_place hev/hev1)
 
-	(sleep_until (>= (device_get_position pod1) 1) 1)
-	(effect_new_on_object_marker pod_effect (ai_vehicle_get drop_pods/1) "hev_base")
+    (objects_attach hev_inserter "pod_attach" (ai_vehicle_get hev/hev1) "pod_attach")
+    (effect_new_on_object_marker effects\cinematics\05\hev_retro_rocket_short (ai_vehicle_get hev/hev1) "retro_rocket")
 
-	(sleep (random_range 20 40))
+    (sleep_until (>= (device_get_position hev_inserter) 1) 1)
+    (effect_new_on_object_marker pod_effect (ai_vehicle_get hev/hev1) "hev_base")
 
-	(effect_new_on_object_marker effects\cinematics\05\hev_door_release (ai_vehicle_get drop_pods/1) "door_release")
-	(sleep 30)
-	(object_damage_damage_section (ai_vehicle_get drop_pods/1) "door" 500)
+    (sleep (random_range 20 40))
 
-	(sleep (random_range 20 40))
-	(ai_vehicle_exit drop_pods/1)
+    (effect_new_on_object_marker effects\cinematics\05\hev_door_release (ai_vehicle_get hev/hev1) "door_release")
+    (sleep 30)
+    (object_damage_damage_section (ai_vehicle_get hev/hev1) "door" 500)
 
-	(objects_detach pod1 (ai_vehicle_get drop_pods/1))
-	(object_destroy pod1)
+    (sleep (random_range 20 40))
+    (ai_vehicle_exit hev/hev1)
+
+    (objects_detach hev_inserter (ai_vehicle_get hev/hev1))
+    (object_destroy hev_inserter)
 )
 ```
  
-
+![HEV](images/odst_0.png) 
+![](images/odst_1.png) 
 
 ---
  
