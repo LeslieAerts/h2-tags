@@ -7,6 +7,7 @@ If you like my work, please consider donating at https://ko-fi.com/lalsy
  
 To use these tags, simply drop `lalsy-tag-releases` into your H2EK/tags folder. 
 Every tag should just work out of the box and has been compressed into their own folder.
+
 ---
  
 ## Characters
