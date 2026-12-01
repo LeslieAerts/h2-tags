@@ -92,8 +92,8 @@ Please follow the tutorial on C20 here: https://c20.reclaimers.net/h2/guides/enc
 )
 ```
  
-![HEV](images/odst_0.png) 
-![](images/odst_1.png) 
+![HEV](img/odst_0.png) 
+![](img/odst_1.png) 
 
 ---
  
