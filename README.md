@@ -16,23 +16,15 @@ Every tag should just work out of the box and has been compressed into their own
 
 ---
  
-## Characters
- 
-No Characters yet 
-![Characters preview](images/characters.png)
- 
----
- 
 ## Vehicles
 ### ODST HEV Pod
  
 The ODST drop pod (HEV), now fully set up for use in gameplay. Below an example script on how to have it be placed.
-The marine_rigged animation has the aditional animations for being inside the pod and an exit animation.
+The marine animation has the aditional animations for being inside the pod and an exit animation. These will need to be parented/added to an existing marine animation graph.
 
 Please follow the tutorial on C20 here: https://c20.reclaimers.net/h2/guides/encounters/insertion_pod/
-
  
-![HEV](img/odst_0.png) 
+[Video](img/mdnafj.mp4) 
 ![HEV](img/odst_1.png) 
 
 ```
@@ -67,39 +59,24 @@ Please follow the tutorial on C20 here: https://c20.reclaimers.net/h2/guides/enc
 ```
 
 ### Phantom Advanced (Under development)
- 
- ![](/img/phantom_advanced.png)
- ![](/img/phantom_advanced_2.png)
-In my vision, the Phantom was supposed to be what it was in Halo 2 E3, Halo 2 and Halo 3 but due to constraints it was never fully realized. My version has:
 
+In my vision, the Phantom was supposed to be what it was in Halo 2 E3, Halo 2 and Halo 3 but due to constraints it was never fully realized. My version has:
+ 
+ ![](/img/phantom_1.png)
+ ![](/img/phantom_2.png)
+ 
 * Useable rear door
 * Open grav lift
 * Full interior
 * Manned turrets that open via sides
 * Landing gear
 * TODO: Full open-able hatches on the side, like Halo 3.
-
-![Phantom Advanced preview](images/phantom-advanced.png)
  
 ### Halo 2 Cut Vehicle: Covenant Lightbridge Ship (Under development)
  
 The covenant lightbridge ship that enables traversal across large chasms due to its deployable lightbridge ship. Requires some scripting
-
-```
-TODO: HSC here
-```
- ### Covenant Lightbridge Ship
-![Covenant Lightbridge Ship preview](images/lightbridge-ship.png)
+![Covenant Lightbridge Ship preview](img/lightship.png)
  
 ### Halo 2 Cut Vehicle: Command Shuttle (Under development)
-  ![](/img/command_shuttle.png)
 The covenant command shuttle seen in storyboards and blockouts, fully re-imagined as a full vehicle with deployable (scripted) drop pods.
-
-```
-TODO: HSC here
-```
-
-
-### Covenant Lightbridge Ship
-
-![Command Shuttle preview](images/command-shuttle.png)
+ ![](/img/command_shuttle.png)
