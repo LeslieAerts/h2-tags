@@ -11,7 +11,7 @@ Every tag should just work out of the box and has been compressed into their own
 
 * [Characters](#characters)
 * [Vehicles](#vehicles)
-* * [ODST Pod](#gameplay-enabled-hev-odst-pod)
+  * [ODST Pod](#odst-hev-pod)
 
 
 ---
@@ -24,11 +24,16 @@ No Characters yet
 ---
  
 ## Vehicles
-### Gameplay Enabled HEV ODST Pod
+### ODST HEV Pod
  
 The ODST drop pod (HEV), now fully set up for use in gameplay. Below an example script on how to have it be placed.
+The marine_rigged animation has the aditional animations for being inside the pod and an exit animation.
 
 Please follow the tutorial on C20 here: https://c20.reclaimers.net/h2/guides/encounters/insertion_pod/
+
+ 
+![HEV](img/odst_0.png) 
+![HEV](img/odst_1.png) 
 
 ```
 (global effect pod_effect "scenarios\custom_levels\solo_headlong\effects\insertion_pod_impact")
@@ -60,6 +65,7 @@ Please follow the tutorial on C20 here: https://c20.reclaimers.net/h2/guides/enc
     (object_destroy hev_inserter)
 )
 ```
+
 ### Phantom Advanced (Under development)
  
  ![](/img/phantom_advanced.png)
@@ -97,10 +103,3 @@ TODO: HSC here
 ### Covenant Lightbridge Ship
 
 ![Command Shuttle preview](images/command-shuttle.png)
- 
-
- 
-![HEV](img/odst_0.png) 
-![](img/odst_1.png) 
-
----
