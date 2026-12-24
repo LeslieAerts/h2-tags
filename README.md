@@ -31,16 +31,24 @@ This ODST comes in 4 variants, regulated via variant/permutations in the model.
 
 #### Default
 ![Default](img/characters/odst_advanced/default.png) 
+
 The default ODST has gotten the chest plate and shoulder plating from H3 ODST.
 
+
 ![Sargeant](img/characters/odst_advanced/sargeant.png) 
+
 The sargeant has an additional radio on his helmet.
 
+
 ![Heavy](img/characters/odst_advanced/heavy.png) 
+
 The heavy has additional armor plating, a reinforced helmet and a red color scheme.
 
+
 ![Sniper](img/characters/odst_advanced/sniper.png) 
+
 The sniper has a different shoulder plating, a visor on his helmet and a blue color scheme.
+
  
 ## Vehicles
 ### ODST HEV Pod
