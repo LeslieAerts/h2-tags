@@ -23,6 +23,8 @@ Note: By request of *digital_dud3.* Please thank him for the great idea!
 
 The retail H2 ODST biped is very minimalistic - and after H3 ODST, the ODST has been fleshed out properly. This is an attempt to get those details back into H2.
 
+![Default](img/characters/odst_advanced/default_2.png) 
+
 This ODST comes in 4 variants, regulated via variant/permutations in the model.
 
 #### Default
